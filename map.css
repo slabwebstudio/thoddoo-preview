@@ -1,0 +1,51 @@
+main.mapping{overflow:hidden;padding:0;background:#13aec9;user-select:none;-webkit-user-select:none}
+#water{isolation:isolate;z-index:0;position:absolute;inset:0;touch-action:none;overflow:hidden}
+#land,.atlas,.pin{position:absolute;top:0;left:0;transform-origin:0 0;pointer-events:none}
+#land{will-change:transform}
+.atlas{width:2500px;height:2200px;left:-1250px;top:-1100px}
+.pin{height:42px;width:38px;display:grid;place-items:center;pointer-events:auto;transition:none;touch-action:none}
+.pin[hidden]{display:none}
+.pin span,.place span,.spot span{display:grid;place-items:center;border-radius:50%;color:white;height:35px;width:35px;box-shadow:0 3px 7px #11233245;border:2px solid white;transition:scale .3s var(--spring)}
+.pin span:before{content:'';position:absolute;bottom:1px;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid white}
+.pin svg{width:18px;height:18px;stroke-width:2.4}
+.pin b{display:none;pointer-events:none;position:absolute;top:42px;font-size:12px;line-height:1.04;font-weight:800;color:#023039;max-width:118px;min-width:100px;text-shadow:0 0 3px white,0 0 3px white,0 0 5px white,0 0 6px white,0 0 6px white}
+.pin.label b{display:block}
+.pin.picked{z-index:2}.picked span{scale:1.35}.picked b{top:48px}
+.maphead{z-index:3;position:absolute;top:calc(15px + var(--top));left:var(--pad);right:var(--pad);display:flex;gap:12px}
+.maphead button,#zoom,aside{background:#ffffffda;-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);box-shadow:0 3px 16px #163c5826,inset 0 1px 3px #fff,0 0 0 .6px #ffffff90}
+.maphead .search{max-width:450px;justify-content:start;padding:0 18px;font-size:16px}
+.maphead .circle{width:51px;height:51px;margin-left:auto}
+#zoom{position:absolute;right:var(--pad);top:calc(82px + var(--top));border-radius:24px;padding:0 5px}
+#zoom button{font-size:23px;width:34px;height:42px;display:block}
+#zoom button+button{border-top:1px solid #0001}
+aside{position:absolute;bottom:0;left:0;width:100%;border-radius:28px 28px 0 0;padding:0 var(--pad) calc(88px + var(--safe));transition:height .32s var(--spring);background:#fffffff5;z-index:3;max-height:calc(100% - var(--top) - 78px)}
+aside.moving{transition:none}
+#credit{position:absolute;right:16px;top:-24px;color:#053649;font-size:11px;text-shadow:0 0 4px white,0 0 5px white;background:#ffffffa8;padding:2px 6px;border-radius:5px}
+#grip{height:29px;width:100%;display:grid;place-items:center;touch-action:none;cursor:grab}
+#grip span{width:39px;height:5px;background:#b9c3c6;border-radius:9px}
+#info{height:calc(100% - 29px);overflow-y:hidden;margin:0 calc(0px - var(--pad));padding:0 var(--pad)}
+.opened #info{overflow-y:auto;overscroll-behavior:contain}
+aside h2 span{font-size:14px;font-weight:530;letter-spacing:-.02em;color:#626970;margin-left:6px}
+aside .chips{margin-top:11px;gap:6px}aside .chips button{font-size:14px;padding:9px 13px;background:#ebeff0;border:none}
+.spots{margin-top:14px}
+.place>span,.spot span{width:45px;height:45px;box-shadow:none;border:0}
+.spot>div{display:flex;align-items:center;gap:12px}
+.spot h2{font-size:20px}
+.spot img{width:60px;height:60px;border-radius:13px}
+.spot .circle{margin-left:auto;background:#edf0f2;width:35px;height:35px}
+.spotActions{padding:14px 0 6px}
+.spotActions .primary{text-decoration:none;flex:1;padding:0 5px;min-height:44px;font-size:15px;gap:6px}
+.spotActions a.primary{background:#e2eeff;color:#115eac}
+.spotActions svg{width:17px}
+@media(min-width:700px){aside{max-width:440px;left:50%;transform:translateX(-50%)}}
+@supports(padding: max(0px)){aside{bottom:0;padding-bottom:calc(88px + var(--safe))}}
+.spot p{font-size:14px;line-height:1.35;margin-top:10px}
+#info .spots{padding-bottom:30px}
+#info .chips{margin-top:9px}
+nav{background:#ffffffda;-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}
+#shell:has(main:not(.mapping)):after{content:'';position:absolute;bottom:0;left:0;right:0;height:calc(90px + var(--safe));pointer-events:none;background:linear-gradient(transparent,#ffffffe0);z-index:5}
+.fly #land,.fly .pin{transition:transform .39s cubic-bezier(.22,.74,.28,1)}
+aside:not(.opened) .spots,aside:has(.spot):not([data-full]) .spots{display:none}
+#info .spot+.spots{margin-top:22px}
+aside .spots .match{min-height:74px}
+@media (max-height:650px){#zoom{top:76px}#zoom button{height:36px;width:28px}.maphead button{height:43px!important}.maphead .circle{width:43px}.pin span{scale:.88}}

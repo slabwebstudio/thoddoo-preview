@@ -1,0 +1,39 @@
+Тодду 360° — демонстрационная концепция
+Каталог, условия, цены и фото гостиниц — https://thoddoo360.vercel.app/
+Карта — © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/19882144
+https://relaxresidencemaldives.com/contact/
+https://www.snaptrip.com/properties/thoddoo/relax-villa-3019129/
+https://divethoddoo.com/ru/diving-thoddoo-prices/
+https://dive-villa.com/
+Футбольное поле — https://www.openstreetmap.org/way/328940750
+Снимок для сверки — Esri World Imagery https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/31959/46049
+Деревья и лодки нарисованы для иллюстрации. Карта не предназначена для навигации.
+
+Фотографии — Unsplash
+https://unsplash.com/photos/ekVU1FISGjw
+https://www.pexels.com/photo/sea-turtle-swimming-in-sea-10498908/
+https://www.pexels.com/photo/turtle-swimming-in-the-water-5007436/
+0-0.jpg https://unsplash.com/photos/nurse-shark-in-blue-water-yiIbImvhBac
+0-1.jpg https://unsplash.com/photos/sharks-swimming-underwater-with-sun-rays-and-fish-7lGA_1b86Ew
+2-1.jpg https://unsplash.com/photos/aerial-view-of-a-tropical-island-surrounded-by-coral-reef-OtjpzW_h8eA
+2-4.jpg https://unsplash.com/photos/an-aerial-view-of-an-island-in-the-middle-of-the-ocean-QeUG1st_HLw
+3-0.jpg https://unsplash.com/photos/people-snorkeling-in-clear-blue-ocean-water-o9ZFXqE_Kyc
+3-4.jpg https://unsplash.com/photos/aerial-view-photography-of-people-in-body-of-water-j0fhHiraqOE
+4-2.jpg https://unsplash.com/photos/people-on-beach-during-daytime-UjBJSV-eXmQ
+5-0.jpg https://unsplash.com/photos/white-speedboat-cruises-across-turquoise-ocean-water-r-6zGgvKOJo
+5-1.jpg https://unsplash.com/photos/a-speedboat-cruises-along-the-blue-waters-_nag8HUqY9M
+6-0.jpg https://unsplash.com/photos/2-dolphins-in-the-water-wN6EybHR2x8
+h0-1.webp https://thoddoo360.vercel.app/t6-v1.webp
+h0-3.webp https://thoddoo360.vercel.app/t6-v3.webp
+h0-7.webp https://thoddoo360.vercel.app/t6-v7.webp
+h1-1.webp https://thoddoo360.vercel.app/t6-h19b.webp
+h1-3.webp https://thoddoo360.vercel.app/t6-oc1.webp
+h1-4.webp https://thoddoo360.vercel.app/t6-oc2.webp
+h2-1.webp https://thoddoo360.vercel.app/t6-r1.webp
+h2-2.webp https://thoddoo360.vercel.app/t6-r2.webp
+h2-3.webp https://thoddoo360.vercel.app/t6-r3.webp
+
+Liquid Glass Web — MIT, https://github.com/gentpan/liquidglass
+Lucide — https://lucide.dev/license
+Oswald, Manrope — SIL Open Font License

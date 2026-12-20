@@ -1,0 +1,27 @@
+.card .photo:after{pointer-events:none;background:linear-gradient(transparent 74%,#0003),radial-gradient(circle at 90% 8%,#0002,transparent 26%)}
+.card .track{overscroll-behavior-x:auto}
+.card .slide,.gallery .slide{width:100%;display:block}
+.card .slide:not(:first-child){scroll-snap-stop:always}
+.card .cardInfo{width:100%;text-align:left;display:block}
+.card .dots{bottom:0}
+.card .dots button{padding:10px 3px}
+.card .dots button:before{width:5px;height:5px;box-shadow:0 1px 3px #0005;background:#ffffffa8}
+.card .dots .current:before{background:white;transform:scale(1.25)}
+.card>.heart{z-index:2}
+.gallery .slide{cursor:zoom-in}
+.gallery .slide:after{pointer-events:none}
+.photoExpand{position:absolute;bottom:13px;right:13px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#171c2180;color:white;box-shadow:inset 0 0 0 1px #fff4;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.photoExpand svg{width:19px;height:19px}
+dialog.viewer{position:fixed;inset:0;margin:0;border:none;border-radius:0;padding:0;width:100vw;max-width:none;height:100dvh;max-height:none;overflow:hidden;background:#08090b;color:white;overscroll-behavior:none}
+dialog.viewer[open]{animation:photoReveal .2s ease-out}
+dialog.viewer::backdrop{background:#000}
+@keyframes photoReveal{from{opacity:0;transform:scale(.96)}}
+.viewer .frame{position:absolute;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.viewer .frame img{object-fit:contain;pointer-events:none;transition:transform .23s ease-out}
+.viewer .frame.tracking img{transition:none}
+.frameBar{display:flex;align-items:center;justify-content:space-between;font-size:15px;position:absolute;top:0;width:100%;padding:calc(var(--top) + 13px) 18px 30px;background:linear-gradient(#0007,transparent);text-shadow:0 1px 4px #0006;pointer-events:none}
+.frameBar button{pointer-events:auto;background:#20212475;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:50%;width:43px;height:43px;display:grid;place-items:center}
+.frameList:not([hidden]){position:absolute;display:flex;gap:8px;bottom:calc(var(--safe) + 20px);left:50%;transform:translateX(-50%);align-items:center}
+.frameList button{width:48px;height:48px;display:block;border-radius:9px;overflow:hidden;opacity:.65}
+.frameList button[aria-pressed=true]{opacity:1;outline:2px solid white;outline-offset:2px}
+@media(min-width:700px){.card .dots button{padding:14px 6px}.card .dots button:before{width:7px;height:7px}}
