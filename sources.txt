@@ -1,16 +1,18 @@
-Тодду 360° — демонстрационная концепция
-Каталог, условия, цены и фото гостиниц — https://thoddoo360.vercel.app/
-Карта — © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright
+Источники для демо «Тодду 360°»
+Каталог, условия, цены и фото гостиниц
+https://thoddoo360.vercel.app/
+Карта © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright
 https://www.openstreetmap.org/way/19882144
 https://relaxresidencemaldives.com/contact/
 https://www.snaptrip.com/properties/thoddoo/relax-villa-3019129/
 https://divethoddoo.com/ru/diving-thoddoo-prices/
 https://dive-villa.com/
-Футбольное поле — https://www.openstreetmap.org/way/328940750
-Снимок для сверки — Esri World Imagery https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/31959/46049
+Футбольное поле
+https://www.openstreetmap.org/way/328940750
+Спутниковый снимок Esri World Imagery https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/31959/46049
 Деревья и лодки нарисованы для иллюстрации. Карта не предназначена для навигации.
 
-Фотографии — Unsplash
+Фотографии с Unsplash и Pexels
 https://unsplash.com/photos/ekVU1FISGjw
 https://www.pexels.com/photo/sea-turtle-swimming-in-sea-10498908/
 https://www.pexels.com/photo/turtle-swimming-in-the-water-5007436/
@@ -34,6 +36,7 @@ h2-1.webp https://thoddoo360.vercel.app/t6-r1.webp
 h2-2.webp https://thoddoo360.vercel.app/t6-r2.webp
 h2-3.webp https://thoddoo360.vercel.app/t6-r3.webp
 
-Liquid Glass Web — MIT, https://github.com/gentpan/liquidglass
-Lucide — https://lucide.dev/license
-Oswald, Manrope — SIL Open Font License
+Liquid Glass Web (MIT), https://github.com/gentpan/liquidglass
+Lucide
+https://lucide.dev/license
+Шрифты Oswald и Manrope (SIL Open Font License)

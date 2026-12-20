@@ -31,7 +31,7 @@ function recentResults(){
  ${recent.length?'<h3>Недавно смотрели</h3>':'<h3>На острове</h3>'}${(recent.length?recent:[1,5,0]).map(i=>`<button class="match" onclick="remember(${i});detail(${i})">${img(items[i].photos[0])}<div><b>${items[i].name}</b><small>${meta(i)}</small></div>${icon('chevron-right')}</button>`).join('')}`;refresh()
 }
 function counter(title,key,n,min,max,fn){
- return `<div class="step"><span>${title}</span>${[-1,1].map((dir,j)=>`${j?'<b>'+n+'</b>':''}<button aria-label="${j?'Увеличить':'Уменьшить'} — ${title}" onclick="${fn}('${key}',${dir})" ${(j?n>=max:n<=min)?'disabled':''}>${j?'+':'−'}</button>`).join('')}</div>`
+ return `<div class="step"><span>${title}</span>${[-1,1].map((dir,j)=>`${j?'<b>'+n+'</b>':''}<button aria-label="${j?'Увеличить':'Уменьшить'} ${title}" onclick="${fn}('${key}',${dir})" ${(j?n>=max:n<=min)?'disabled':''}>${j?'+':'−'}</button>`).join('')}</div>`
 }
 function planner(n){
  stepNo=n

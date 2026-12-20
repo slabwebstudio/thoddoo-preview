@@ -18,7 +18,7 @@ function startDates(){
 function adjust(key,n){pending[key]+=n;configure()}
 function configure(){
  const x=pending,i=x.i
- $('#steppers').innerHTML=counter(stay(i)?'Гости':'Взрослые','a',x.a,1,items[i].max||15,'adjust')+(i===0?counter('6–11 лет · −50%','k',x.k,0,10,'adjust')+counter('До 5 лет · бесплатно','b',x.b,0,10,'adjust'):'')
+ $('#steppers').innerHTML=counter(stay(i)?'Гости':'Взрослые','a',x.a,1,items[i].max||15,'adjust')+(i===0?counter('6-11 лет · −50%','k',x.k,0,10,'adjust')+counter('До 5 лет · бесплатно','b',x.b,0,10,'adjust'):'')
  $('#summary').innerHTML=`<strong>${stay(i)?'от ':''}${money(cost(x))}</strong><small>${guests(count(x))}</small>`
 }
 function statusTo(next){
@@ -47,7 +47,7 @@ function tripPage(){
  const ends=plan.map(x=>stay(x.i)?x.end:x.date).sort()
  const first=fmt(plan[0].date),last=fmt(ends.at(-1)),waiting=tripStatus==='pending',confirmed=tripStatus==='confirmed'
  return `<button class="tripCover" onclick="showMap()">
- ${img('2-1')}<span><b>Тодду</b>${first===last?first:first+' — '+last}</span><em>${icon('map')} Карта</em></button>
+ ${img('2-1')}<span><b>Тодду</b>${first===last?first:first+' - '+last}</span><em>${icon('map')} Карта</em></button>
  ${waiting||confirmed?`<div class="status">${icon(confirmed?'check-circle-2':'clock')}<b>${confirmed?'Бронь подтверждена':'Ожидает подтверждения'} · Демо</b><small>Реальной заявки нет.${waiting?' Нажмите, чтобы увидеть пример ответа.':''}</small>${waiting?'<button class="edit" onclick="simulate()">Показать ответ организатора</button>':''}</div>`:''}
  ${plan.map((x,j)=>`${x.date!==plan[j-1]?.date?`<h3 class="day">${fmt(x.date,{day:'numeric',month:'long',weekday:'long'})}</h3>`:''}${tripRow(x,j)}`).join('')}
  <button class="link" onclick="cat=0;lastY=0;go(0)">${icon('plus')} Добавить ещё</button>
@@ -69,7 +69,7 @@ function sendDemo(){
 }
 function simulate(){
  statusTo('confirmed');go(3)
- modal('response',`<div class="body"><div class="stamp">${icon('check')}</div><h2>До встречи на Тодду!</h2><p>Места подтверждены. Все детали — в разделе «Поездки».</p><small>Пример ответа · Реальной брони нет</small></div><div class="action"><button class="primary wide" onclick="hide()">К поездке</button></div>`,'Пример подтверждения')
+ modal('response',`<div class="body"><div class="stamp">${icon('check')}</div><h2>До встречи на Тодду!</h2><p>Места подтверждены. Подробности в разделе «Поездки».</p><small>Пример ответа · Реальной брони нет</small></div><div class="action"><button class="primary wide" onclick="hide()">К поездке</button></div>`,'Пример подтверждения')
 }
 
 function included(i){

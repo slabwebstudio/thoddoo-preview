@@ -1,5 +1,5 @@
 /**
- * liquid-glass.js v1.0.0 — refractive "liquid glass" for the web that renders the same in Chromium,
+ * liquid-glass.js v1.0.0 - refractive "liquid glass" for the web that renders the same in Chromium,
  * WebKit (Safari, every iOS browser) and Gecko (Firefox).
  *
  * The glass bends the element's OWN rendered pixels with an SVG feDisplacementMap referenced from
@@ -90,7 +90,7 @@ function profileTable(curvature, ior) {
 
 /**
  * Paint the displacement map for a lens into a canvas.
- * Returns { canvas, width, height, scale } — usable by the SVG path (as a data URL) and by WebGL
+ * Returns { canvas, width, height, scale } - usable by the SVG path (as a data URL) and by WebGL
  * (as a texture), so both renderers share one optical model.
  */
 export function renderLensMap(options = {}, scale = 1) {
@@ -234,7 +234,7 @@ function defsNode() {
   svgRoot.setAttribute('aria-hidden', 'true');
   svgRoot.setAttribute('width', '0');
   svgRoot.setAttribute('height', '0');
-  // Not display:none — filters inside a display:none <svg> stop resolving in some engines.
+  // Not display:none - filters inside a display:none <svg> stop resolving in some engines.
   svgRoot.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;pointer-events:none';
   svgRoot.appendChild(document.createElementNS(NS, 'defs'));
   document.body.appendChild(svgRoot);
@@ -253,7 +253,7 @@ const CHANNELS = [
   '0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0',
 ];
 
-// Filter graph (all coordinates are fractions of the element box — see bendScale):
+// Filter graph (all coordinates are fractions of the element box - see bendScale):
 //   map        = lens PNG over neutral grey (128 = no bend), only inside the lens rect
 //   bend       = map with R/G squeezed towards 128 where the engine scales x and y differently
 //   refracted  = feDisplacementMap(source, bend)           (x3 with per-channel scale when chroma > 0)
@@ -310,7 +310,7 @@ function buildGraph(filter, p) {
   return { image, aspect, blur, displace, lensRect };
 }
 
-// With primitiveUnits="objectBoundingBox" (the only units WebKit renders — userSpaceOnUse turns the
+// With primitiveUnits="objectBoundingBox" (the only units WebKit renders - userSpaceOnUse turns the
 // whole element blank), feDisplacementMap's `scale` is a fraction of the box, and each engine turns
 // it into pixels differently (measured):
 //   Blink:  x and y both use width
@@ -344,7 +344,7 @@ let uid = 0;
  * Put a glass lens on `target`.
  *
  * mode 'content' (default): bends target's own pixels. Works everywhere. Put the thing to refract
- *   INSIDE target (or a decorative copy of it — see references/patterns.md).
+ *   INSIDE target (or a decorative copy of it - see references/patterns.md).
  * mode 'backdrop': bends what is behind target via `backdrop-filter: url()`. Chromium only; other
  *   engines get `fallback` (a plain CSS backdrop-filter) instead.
  *
@@ -354,7 +354,7 @@ let uid = 0;
  *   fallback: str   backdrop-filter used by mode 'backdrop' outside Chromium
  *   sync: true      apply updates immediately instead of on the next animation frame
  *   hidden: true    no lens at all (filter removed; with clip, the element is clipped away).
- *                   Toggle with update({ hidden }) — e.g. a magnifier when the pointer leaves
+ *                   Toggle with update({ hidden }) - e.g. a magnifier when the pointer leaves
  *
  * Lens coordinates are CSS px relative to target's border box; they are converted to fractions of
  * that box internally, and the filter output is clipped to it.
